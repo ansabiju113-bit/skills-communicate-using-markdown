@@ -7,3 +7,17 @@
 # Image
 ## Image of Yaktocat
 ![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
+
+# COD3
+## Python3
+```python
+print("Hello World!")
+```
+## C-Programming
+```c
+#include<stdio.h>
+void main()
+{
+  printf("Hello World!");
+}
+```
